@@ -18,7 +18,7 @@ This skill uses a Hidden Markov Model (HMM) to decode "hidden" market states fro
 Run the tool from the skill's directory:
 
 ```bash
-python3 skills/market-regime/market_hmm_tool.py --ticker ^GSPC --interval 1d --days 730
+python3 market_hmm_tool.py --ticker ^GSPC --interval 1d --days 730
 ```
 
 ### Parameters
